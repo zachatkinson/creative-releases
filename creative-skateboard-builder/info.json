@@ -1,14 +1,18 @@
 {
-    "version": "1.4.0",
-    "package": "https://github.com/zachatkinson/creative-releases/releases/download/creative-skateboard-builder-1.4.0/creative-skateboard-builder-1.4.0.zip",
-    "sha256": "66c30c72c747394fb5dcd7b09f6aecfc0b8926a1d4df8a13a84eba9430437470",
+    "version": "1.5.0",
+    "package": "https://github.com/zachatkinson/creative-releases/releases/download/creative-skateboard-builder-1.5.0/creative-skateboard-builder-1.5.0.zip",
+    "sha256": "680bd9f9744f017f61237e1584efbbaaa886e820932e69dd7e2bf76d408cd9b4",
     "requires": "7.0",
     "requires_php": "8.5",
     "tested": "7.1",
-    "url": "https://github.com/zachatkinson/creative-releases/releases/tag/creative-skateboard-builder-1.4.0",
+    "url": "https://github.com/zachatkinson/creative-releases/releases/tag/creative-skateboard-builder-1.5.0",
     "changelog": [
-        "View in 3D: where a kit turns it on, the shopper turns and zooms the build in 3D, drawn to scale from the parts' sizes. Where the browser can't show it, the board is drawn flat as before.",
-        "A deck's nose and tail lengths, its concave depth and kick angle, and a wheel's width can be given on Part specs and in the specs import. Each is optional.",
-        "On a kit whose 3D view is on, the Catalogue check names a deck or wheel it draws at a usual size, with the size to fill in."
+        "The admin is rebuilt on WordPress's own cards and tables: Settings > Builder, a kit's Build tab, Part specs, the makers' charts, the specs import and the Catalogue check. Where the admin's own script doesn't load, each is the server's form, as before.",
+        "Board view: a kit shows the board as the 2D picture, opens it in 3D, or offers both, as a kit with the 3D view on did in 1.4.0. A kit of 1.4.0 keeps what it showed.",
+        "A kit can give each step its own question, decide who chooses assembly, turn off Save build or Link to this build, and choose where the 3D view opens.",
+        "A shop can list each step's parts in its own menu order in place of the most sold first.",
+        "The Catalogue check can offer parts kept out back in the builder, several at once.",
+        "The 3D view draws a wheel's outer face from its photo, where the photo shows one wheel face-on.",
+        "The shop's own new-order email leaves out the returns notice and keeps the build's lead time."
     ]
 }
