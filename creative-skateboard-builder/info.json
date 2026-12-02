@@ -1,18 +1,12 @@
 {
-    "version": "1.5.0",
-    "package": "https://github.com/zachatkinson/creative-releases/releases/download/creative-skateboard-builder-1.5.0/creative-skateboard-builder-1.5.0.zip",
-    "sha256": "680bd9f9744f017f61237e1584efbbaaa886e820932e69dd7e2bf76d408cd9b4",
+    "version": "1.6.0",
+    "package": "https://github.com/zachatkinson/creative-releases/releases/download/creative-skateboard-builder-1.6.0/creative-skateboard-builder-1.6.0.zip",
+    "sha256": "f5df12bd39672bb4837ee9eee8131f5a8d599aa85cddcf8e3344809580f58c0f",
     "requires": "7.0",
     "requires_php": "8.5",
     "tested": "7.1",
-    "url": "https://github.com/zachatkinson/creative-releases/releases/tag/creative-skateboard-builder-1.5.0",
+    "url": "https://github.com/zachatkinson/creative-releases/releases/tag/creative-skateboard-builder-1.6.0",
     "changelog": [
-        "The admin is rebuilt on WordPress's own cards and tables: Settings > Builder, a kit's Build tab, Part specs, the makers' charts, the specs import and the Catalogue check. Where the admin's own script doesn't load, each is the server's form, as before.",
-        "Board view: a kit shows the board as the 2D picture, opens it in 3D, or offers both, as a kit with the 3D view on did in 1.4.0. A kit of 1.4.0 keeps what it showed.",
-        "A kit can give each step its own question, decide who chooses assembly, turn off Save build or Link to this build, and choose where the 3D view opens.",
-        "A shop can list each step's parts in its own menu order in place of the most sold first.",
-        "The Catalogue check can offer parts kept out back in the builder, several at once.",
-        "The 3D view draws a wheel's outer face from its photo, where the photo shows one wheel face-on.",
-        "The shop's own new-order email leaves out the returns notice and keeps the build's lead time."
+        "See it at real size: on an iPhone or iPad, a button in the open 3D view shows the board in the room at its real size in Quick Look, with an Add to cart banner where the build is ready. On Android it places the board on the floor through WebXR, and on a computer it shows a QR code that opens the build on a phone. A kit's Build tab can turn it off."
     ]
 }
