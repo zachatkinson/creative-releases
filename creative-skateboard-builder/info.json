@@ -1,22 +1,14 @@
 {
-    "version": "1.10.0",
-    "package": "https://github.com/zachatkinson/creative-releases/releases/download/creative-skateboard-builder-1.10.0/creative-skateboard-builder-1.10.0.zip",
-    "sha256": "61701aed3f47485369d012738ab646079edaa08938a4be83d3e962b5f65690d5",
+    "version": "1.11.0",
+    "package": "https://github.com/zachatkinson/creative-releases/releases/download/creative-skateboard-builder-1.11.0/creative-skateboard-builder-1.11.0.zip",
+    "sha256": "4a24b16d1eb4e16980ee25705f6a9c893a89953f4d1acf52d1c0efec516f320e",
     "requires": "7.0",
     "requires_php": "8.5",
     "tested": "7.2",
-    "url": "https://github.com/zachatkinson/creative-releases/releases/tag/creative-skateboard-builder-1.10.0",
+    "url": "https://github.com/zachatkinson/creative-releases/releases/tag/creative-skateboard-builder-1.11.0",
     "changelog": [
-        "A3 of a shopper's own graphic: the proof and two confirmations at the review, the graphic on the deck's own cart and order lines, approval or refusal with a refund on the order, and the print file, made in the background. Each value the print supplier decides is a setting, with a default from published custom deck printers' specs.",
-        "Your own graphic is on for a new kit and stays off on each kit set up before, until its Build tab turns it on. A build with one goes to the cart once the shopper confirms its proof.",
-        "The shopper is emailed when their graphic is approved or refused, and the shop when an order with one is placed. Each is turned on or off and worded at WooCommerce > Settings > Emails.",
-        "After the review, a build with the shopper's own graphic is shown by the graphic in the cart, at checkout, on the order, in the emails, in the Build box and on the assembly ticket, and the order's deck line says where its review stands.",
-        "WooCommerce > Settings > Builder has a Kit features card, the shop's default for twelve of each kit's switches. A kit's Build tab offers Shop default on each, and kits that set their own are listed under the form.",
-        "A shopper's graphic is refused, and a print file is not made, while the disk would keep less free space than the shop sets. Site Health checks the free space, the image editor, how many graphics the site keeps and the key their files are named by.",
-        "A file is uploaded as it is chosen, a picked deck that takes a graphic links to the upload, a visitor's graphics come into their account when they sign in, and a saved build says until when its graphic is kept.",
-        "A kit can sell a custom deck on its own: a build of the deck alone has nothing to assemble.",
-        "A pick's answer that comes late no longer moves the cards, the bar or Next.",
-        "Fixes from the 1.9.0 review and the 1.10.0 release audit, listed in CHANGELOG.md.",
-        "For developers: the members 1.9.0's code no longer reads are removed, each listed in CHANGELOG.md; what 1.9.0's code still reaches stays until 1.11.0."
+        "A graphic that may print a little soft is ordered once the shopper confirms it, a graphic can be slid anywhere it still covers the deck, and a refusal paid back by hand is recorded when staff mark it paid back.",
+        "Fixes from the 1.10.0 review, listed in CHANGELOG.md.",
+        "For developers: what 1.9.0's code still reaches stays until 1.12.0."
     ]
 }
