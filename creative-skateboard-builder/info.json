@@ -1,14 +1,16 @@
 {
-    "version": "1.11.0",
-    "package": "https://github.com/zachatkinson/creative-releases/releases/download/creative-skateboard-builder-1.11.0/creative-skateboard-builder-1.11.0.zip",
-    "sha256": "4a24b16d1eb4e16980ee25705f6a9c893a89953f4d1acf52d1c0efec516f320e",
+    "version": "1.12.0",
+    "package": "https://github.com/zachatkinson/creative-releases/releases/download/creative-skateboard-builder-1.12.0/creative-skateboard-builder-1.12.0.zip",
+    "sha256": "c2ebd8ca01e20ee8a7778b34a1f3c0c45e564e04e813178f719bb0874e752d03",
     "requires": "7.0",
     "requires_php": "8.5",
     "tested": "7.2",
-    "url": "https://github.com/zachatkinson/creative-releases/releases/tag/creative-skateboard-builder-1.11.0",
+    "url": "https://github.com/zachatkinson/creative-releases/releases/tag/creative-skateboard-builder-1.12.0",
     "changelog": [
-        "A graphic that may print a little soft is ordered once the shopper confirms it, a graphic can be slid anywhere it still covers the deck, and a refusal paid back by hand is recorded when staff mark it paid back.",
-        "Fixes from the 1.10.0 review, listed in CHANGELOG.md.",
-        "For developers: what 1.9.0's code still reaches stays until 1.12.0."
+        "No new feature: fixes from the 1.11.0 review and from the release's own audit, among them French numbers shown with their no-break space and plain-text emails that keep an apostrophe, each listed in CHANGELOG.md.",
+        "My builds opens faster for a customer with many saved builds.",
+        "Tested up to WooCommerce 11.4.",
+        "For developers: fifteen 1.7.0 class names that only aliased a moved class, and a graphic-retention method nothing calls, are removed, each listed in CHANGELOG.md.",
+        "For developers: what 1.11.0's code still reaches, or its container still lists, stays until 1.13.0."
     ]
 }
