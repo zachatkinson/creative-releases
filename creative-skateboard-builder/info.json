@@ -1,16 +1,14 @@
 {
-    "version": "1.12.0",
-    "package": "https://github.com/zachatkinson/creative-releases/releases/download/creative-skateboard-builder-1.12.0/creative-skateboard-builder-1.12.0.zip",
-    "sha256": "c2ebd8ca01e20ee8a7778b34a1f3c0c45e564e04e813178f719bb0874e752d03",
+    "version": "1.13.0",
+    "package": "https://github.com/zachatkinson/creative-releases/releases/download/creative-skateboard-builder-1.13.0/creative-skateboard-builder-1.13.0.zip",
+    "sha256": "8557dae3121522b5f5dbf7240ebb7a6c157dbc36bfc3f40cb030e7c1e99f738b",
     "requires": "7.0",
     "requires_php": "8.5",
     "tested": "7.2",
-    "url": "https://github.com/zachatkinson/creative-releases/releases/tag/creative-skateboard-builder-1.12.0",
+    "url": "https://github.com/zachatkinson/creative-releases/releases/tag/creative-skateboard-builder-1.13.0",
     "changelog": [
-        "No new feature: fixes from the 1.11.0 review and from the release's own audit, among them French numbers shown with their no-break space and plain-text emails that keep an apostrophe, each listed in CHANGELOG.md.",
-        "My builds opens faster for a customer with many saved builds.",
-        "Tested up to WooCommerce 11.4.",
-        "For developers: fifteen 1.7.0 class names that only aliased a moved class, and a graphic-retention method nothing calls, are removed, each listed in CHANGELOG.md.",
-        "For developers: what 1.11.0's code still reaches, or its container still lists, stays until 1.13.0."
+        "The deck step asks who the board is for and the width first, then lists that width's decks. A custom deck opens its artwork editor in the board's place, where the graphic is moved, scaled by its corners and turned, and the deck can be sold alone.",
+        "Fixes from the 1.12.0 review, listed in CHANGELOG.md.",
+        "For developers: three members no code of this release or of 1.12.0 calls are removed, each listed in CHANGELOG.md; what 1.12.0's code still reaches, or its container still lists, stays until 1.14.0."
     ]
 }
